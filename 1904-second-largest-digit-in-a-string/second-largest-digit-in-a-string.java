@@ -7,6 +7,7 @@ class Solution {
                     return d - '0';
                 seen = true;
             }
+            
         return -1;
     }
 }
